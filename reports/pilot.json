@@ -1,0 +1,352 @@
+{
+  "seed": 691073,
+  "columns": [
+    "log_amount",
+    "log_relative",
+    "sin_time",
+    "cos_time",
+    "sin_day",
+    "cos_day",
+    "history_n",
+    "destinations",
+    "in_senders",
+    "in_total",
+    "in_n_5m",
+    "in_peers_5m",
+    "in_sum_5m",
+    "out_n_5m",
+    "out_peers_5m",
+    "out_sum_5m",
+    "to_n_5m",
+    "to_peers_5m",
+    "to_total_5m",
+    "target_prior_days",
+    "pair_prior",
+    "in_gap",
+    "out_gap",
+    "to_gap",
+    "pair_gap",
+    "split_gap",
+    "fund_gap",
+    "in_n_15m",
+    "in_sum_15m",
+    "in_peers_15m",
+    "out_n_15m",
+    "out_sum_15m",
+    "out_peers_15m",
+    "in_n_1h",
+    "in_sum_1h",
+    "in_peers_1h",
+    "out_n_1h",
+    "out_sum_1h",
+    "out_peers_1h",
+    "in_n_24h",
+    "in_sum_24h",
+    "in_peers_24h",
+    "out_n_24h",
+    "out_sum_24h",
+    "out_peers_24h",
+    "in_ratio",
+    "out_ratio",
+    "to_ratio",
+    "pool_ratio",
+    "parts_ratio",
+    "fund_ratio",
+    "new_recipient"
+  ],
+  "widths": [
+    52,
+    192,
+    96,
+    32,
+    1
+  ],
+  "parameters": 31841,
+  "dates": [
+    "2024-01-01",
+    "2024-08-28",
+    "2024-10-07",
+    "2025-02-04",
+    "2025-03-01"
+  ],
+  "epoch": 16,
+  "train_validation_bce": [
+    [
+      0.08504382520914078,
+      0.087545245885849
+    ],
+    [
+      0.07638870924711227,
+      0.0793665423989296
+    ],
+    [
+      0.07197366654872894,
+      0.07566031068563461
+    ],
+    [
+      0.06966593116521835,
+      0.07369553297758102
+    ],
+    [
+      0.06502465158700943,
+      0.06940572708845139
+    ],
+    [
+      0.06291541457176208,
+      0.06750302016735077
+    ],
+    [
+      0.0614369660615921,
+      0.06604791432619095
+    ],
+    [
+      0.060220494866371155,
+      0.06497310847043991
+    ],
+    [
+      0.059017471969127655,
+      0.06363695859909058
+    ],
+    [
+      0.05798281356692314,
+      0.06379106640815735
+    ],
+    [
+      0.05724355950951576,
+      0.06354358792304993
+    ],
+    [
+      0.057222045958042145,
+      0.06363904476165771
+    ],
+    [
+      0.057102326303720474,
+      0.06373938173055649
+    ],
+    [
+      0.05534819886088371,
+      0.06289904564619064
+    ],
+    [
+      0.05570979788899422,
+      0.06266026198863983
+    ],
+    [
+      0.05441872030496597,
+      0.0625220537185669
+    ]
+  ],
+  "train": {
+    "n": 224000,
+    "positive": 21593,
+    "alerts": 16304,
+    "tp": 15578,
+    "fp": 726,
+    "fn": 6015,
+    "precision": 0.9555,
+    "recall": 0.7214
+  },
+  "test": {
+    "n": 96000,
+    "positive": 9086,
+    "alerts": 6854,
+    "tp": 6482,
+    "fp": 372,
+    "fn": 2604,
+    "precision": 0.9457,
+    "recall": 0.7134
+  },
+  "stability": {
+    "n": 96000,
+    "positive": 9086,
+    "alerts": 6807,
+    "tp": 6401,
+    "fp": 406,
+    "fn": 2685,
+    "precision": 0.9404,
+    "recall": 0.7045
+  },
+  "disagree": 0.010385416666666666,
+  "stress": {
+    "n": 20000,
+    "positive": 1859,
+    "alerts": 1250,
+    "tp": 1142,
+    "fp": 108,
+    "fn": 717,
+    "precision": 0.9136,
+    "recall": 0.6143
+  },
+  "scenarios": {
+    "chain": {
+      "n": 835,
+      "positive": 835,
+      "alerts": 325,
+      "tp": 325,
+      "fp": 0,
+      "fn": 510,
+      "precision": 1.0,
+      "recall": 0.3892
+    },
+    "deposit": {
+      "n": 5670,
+      "positive": 0,
+      "alerts": 29,
+      "tp": 0,
+      "fp": 29,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    "equipment": {
+      "n": 889,
+      "positive": 0,
+      "alerts": 2,
+      "tp": 0,
+      "fp": 2,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    "everyday": {
+      "n": 59026,
+      "positive": 0,
+      "alerts": 139,
+      "tp": 0,
+      "fp": 139,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    "fragment": {
+      "n": 2512,
+      "positive": 2512,
+      "alerts": 2511,
+      "tp": 2511,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.9996
+    },
+    "group_purchase": {
+      "n": 343,
+      "positive": 0,
+      "alerts": 23,
+      "tp": 0,
+      "fp": 23,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    "initial": {
+      "n": 1670,
+      "positive": 0,
+      "alerts": 4,
+      "tp": 0,
+      "fp": 4,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    "installment": {
+      "n": 830,
+      "positive": 0,
+      "alerts": 60,
+      "tp": 0,
+      "fp": 60,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    "payout": {
+      "n": 839,
+      "positive": 839,
+      "alerts": 303,
+      "tp": 303,
+      "fp": 0,
+      "fn": 536,
+      "precision": 1.0,
+      "recall": 0.3611
+    },
+    "pool": {
+      "n": 10126,
+      "positive": 0,
+      "alerts": 9,
+      "tp": 0,
+      "fp": 9,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    "refund": {
+      "n": 804,
+      "positive": 0,
+      "alerts": 1,
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    "relay": {
+      "n": 1658,
+      "positive": 1658,
+      "alerts": 475,
+      "tp": 475,
+      "fp": 0,
+      "fn": 1183,
+      "precision": 1.0,
+      "recall": 0.2865
+    },
+    "rent": {
+      "n": 768,
+      "positive": 0,
+      "alerts": 46,
+      "tp": 0,
+      "fp": 46,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    "salary": {
+      "n": 5178,
+      "positive": 0,
+      "alerts": 52,
+      "tp": 0,
+      "fp": 52,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    "scatter": {
+      "n": 3216,
+      "positive": 2412,
+      "alerts": 2222,
+      "tp": 2217,
+      "fp": 5,
+      "fn": 195,
+      "precision": 0.9977,
+      "recall": 0.9192
+    },
+    "spend": {
+      "n": 806,
+      "positive": 0,
+      "alerts": 2,
+      "tp": 0,
+      "fp": 2,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    "split": {
+      "n": 830,
+      "positive": 830,
+      "alerts": 651,
+      "tp": 651,
+      "fp": 0,
+      "fn": 179,
+      "precision": 1.0,
+      "recall": 0.7843
+    }
+  }
+}
