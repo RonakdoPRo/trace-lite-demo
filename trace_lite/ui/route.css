@@ -1,0 +1,54 @@
+.player {
+  --sea:var(--surface); --mint:var(--accent); --paper:var(--ink); --sub:var(--second);
+  --railway:var(--hair); --warning:var(--mid); --alert:var(--high); --safe:var(--low);
+  container-type:inline-size;color:var(--ink);padding:16px 20px;border-radius:var(--panel);
+  background:var(--surface);border:1px solid var(--hair)
+}
+.player .heading,.now,.controls,.player .footer,.play,.player label,.timeline {display:flex;align-items:center;gap:12px}
+.player .heading,.player .footer {justify-content:space-between}
+.player h2 {font-size:var(--md);font-weight:500}
+.date,.current,.player .footer {color:var(--sub);font-size:var(--sm)}
+.now {align-items:baseline;margin:8px 0 0;min-width:0;flex-wrap:wrap;gap:4px 16px}
+.now strong {font-weight:600;font-size:var(--xl);line-height:1.3;overflow-wrap:anywhere}
+.now .current {white-space:nowrap;text-overflow:ellipsis;overflow:hidden;min-width:0}
+.stage {position:relative;height:176px;margin:4px -8px 12px}
+.stage svg {display:block;width:100%;height:100%;overflow:visible}
+.stage text {font-family:inherit;font-size:var(--sm);fill:var(--paper)}
+.stage .number {font-size:var(--md);font-weight:600}
+.stage .node-name {font-weight:600}
+.stage .node-score {font-size:var(--md);font-weight:600;fill:var(--sea)}
+.stage .high {color:var(--alert)}
+.stage .mid {color:var(--warning)}
+.stage .low {color:var(--safe)}
+.stage .level,.stage .circle {fill:currentColor}
+.stage .edge {fill:none;stroke:currentColor;stroke-width:2.5}
+.stage .tick {stroke:var(--railway);stroke-width:1;stroke-dasharray:2 5}
+.stage .path-arrow {fill:currentColor}
+.stage .cursor {fill:var(--paper);stroke:var(--sea);stroke-width:2}
+.stage .ring {fill:none;stroke:currentColor;stroke-width:1.5}
+.stage .trail {stroke:var(--chart);stroke-width:3;fill:none}
+.controls {gap:24px;border-top:1px solid var(--railway);padding:16px 0 8px}
+.player button {min-height:38px}
+.player button:focus-visible,.player input:focus-visible {outline:3px solid var(--paper);outline-offset:3px}
+.player .play {display:flex;min-width:132px;justify-content:center;gap:8px;font-weight:600;font-size:var(--body);color:var(--sea);background:var(--paper);border-radius:8px}
+.play svg {width:18px;height:18px;fill:currentColor;flex-shrink:0}
+.timeline {flex:1;gap:8px}
+.timeline button {flex:1;text-align:left;color:var(--sub);font-size:var(--sm)}
+.track {position:relative;display:block;margin-bottom:6px;height:3px;background:var(--railway)}
+.track i {display:block;height:100%;background:var(--mint);transform-origin:left center}
+.timeline [aria-pressed=true] {color:var(--mint);font-weight:600}
+.player .footer,.player label {min-height:32px}
+.player label {gap:8px;cursor:pointer}
+.player input {accent-color:var(--mint);width:16px;height:16px;margin:0}
+@media (hover:hover) and (pointer:fine) {
+  .player .play:hover {background:var(--focus)}
+  .timeline button:hover,.player label:hover {color:var(--paper)}
+}
+@container (max-width:480px) {
+  .stage {height:300px;margin:8px 0}
+  .player .heading {flex-wrap:wrap;gap:4px}
+  .controls {gap:8px;padding-top:12px;flex-direction:column-reverse;align-items:stretch}
+  .play {width:100%}
+  .timeline button {text-align:center}
+  .stage .number {font-size:var(--body)}
+}
