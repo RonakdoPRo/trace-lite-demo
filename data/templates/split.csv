@@ -1,0 +1,4 @@
+transactionId|date|time|sourceAccount|destinationAccount|amount|currency
+D1|2026-11-25|11:03:30|S-1|S-2|83000|KZT
+D2|2026-11-25|11:05:10|S-2|S-3|32500|KZT
+D3|2026-11-25|11:08:30|S-2|S-4|47000|KZT
