@@ -1,0 +1,6 @@
+-r requirements-test.txt
+scikit-learn==1.10.0
+scipy==1.18.1
+torch==2.16.0
+pytorch-lightning==2.6.6
+torchmetrics==1.9.0
